@@ -1,1 +1,3 @@
 ts,asset,series,market_ticker,title,sub_title,strike_type,floor,cap,side,action,close_time,hours_left,spot,sigma_ann,p_model,kalshi_prob,odds,edge_pct,kelly_pct,stake,volume,event_ticker
+2026-12-10T17:02:16.322006+00:00,SOL,KXSOLE,KXSOLE-26DEC1017-B59,"SOL price on Dec 10, 2026?",$59 to 59.9999,between,59.0,59.9999,no,buy,2026-12-10T22:00:00Z,4.96,59.43,109.2,0.672,0.636,1.571,5.6,9.9,2.28,400.0,KXSOLE-26DEC1017
+2026-12-10T17:02:16.322006+00:00,SOL,KXSOLD,KXSOLD-26DEC1017-T58.9999,"SOL price on Dec 10, 2026?",$59 or above,greater,58.9999,,no,buy,2026-12-10T22:00:00Z,4.96,59.43,109.2,0.363,0.356,2.811,2.0,1.1,0.25,1898.68,KXSOLD-26DEC1017
