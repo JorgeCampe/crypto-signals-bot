@@ -1,1 +1,2 @@
 ts,asset,series,market_ticker,title,sub_title,strike_type,floor,cap,side,action,close_time,hours_left,spot,sigma_ann,p_model,kalshi_prob,odds,edge_pct,kelly_pct,stake,volume,event_ticker
+2026-12-18T23:47:52.762993+00:00,XRP,KXXRP,KXXRP-26DEC1917-B0.7699500,"Ripple price at Dec 19, 2026 at 5pm EST?",$0.76 to 0.7799,between,0.76,0.7799,no,buy,2026-12-19T22:00:00Z,22.2,0.7701,91.5,0.712,0.607,1.648,17.3,23.2,5.33,460.0,KXXRP-26DEC1917
