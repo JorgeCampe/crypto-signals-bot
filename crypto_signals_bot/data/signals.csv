@@ -1,2 +1,3 @@
 ts,asset,series,market_ticker,title,sub_title,strike_type,floor,cap,side,action,close_time,hours_left,spot,sigma_ann,p_model,kalshi_prob,odds,edge_pct,kelly_pct,stake,volume,event_ticker
-2026-12-18T23:47:52.762993+00:00,XRP,KXXRP,KXXRP-26DEC1917-B0.7699500,"Ripple price at Dec 19, 2026 at 5pm EST?",$0.76 to 0.7799,between,0.76,0.7799,no,buy,2026-12-19T22:00:00Z,22.2,0.7701,91.5,0.712,0.607,1.648,17.3,23.2,5.33,460.0,KXXRP-26DEC1917
+2026-12-19T03:18:34.213820+00:00,XRP,KXXRP,KXXRP-26DEC1917-B0.7899500,"Ripple price at Dec 19, 2026 at 5pm EST?",$0.78 to 0.7999,between,0.78,0.7999,no,buy,2026-12-19T22:00:00Z,18.69,0.7885,91.7,0.697,0.597,1.675,16.8,22.2,5.12,709.0,KXXRP-26DEC1917
+2026-12-19T03:18:34.213820+00:00,SOL,KXSOLD,KXSOLD-26DEC1823-T59.4999,"SOL price on Dec 18, 2026?",$59.5 or above,greater,59.4999,,yes,buy,2026-12-19T04:00:00Z,0.69,59.41,103.0,0.411,0.356,2.811,15.5,8.3,1.91,273.72,KXSOLD-26DEC1823
